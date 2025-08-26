@@ -15,6 +15,6 @@ public class CartServiceImpl implements ICartService {
 
     @Override
     public void addToCart(Integer uid, Integer pid, Integer amount, String username) {
-        System.out.println("hello");
+      
     }
 }
